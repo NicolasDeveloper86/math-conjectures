@@ -21,6 +21,7 @@ LEAN_FILES=(
   11-mo475478-stanley-bivariate/ExtremeRankFactor.lean
   11-mo475478-stanley-bivariate/WidthThreeSupport.lean
   12-mo507835-phan-lattice/PhanFiniteBlocks.lean
+  13-oeis-a403080-diagonal-grid/DiagonalGrid.lean
 )
 
 echo "=== 1. Checking Lean 4 files for sorry/admit/unsafe/custom axioms ==="

@@ -17,9 +17,22 @@ $$
 
 The [proof](PENULTIMATE.md) prescribes the grid-edge endpoints on one odd diagonal and requires one endpoint on each other odd diagonal. For a fixed board, every admissible pattern of the same size on the chosen diagonal occurs equally often. The [illustrated note](Two-fewer-diagonals.pdf) shows the change on a $6\times 6$ board.
 
+## Lean 4 proof
+
+[`DiagonalGrid.lean`](DiagonalGrid.lean) uses Lean 4.36.0 core. Its final theorems count perfect matchings by their edges. In `A403080.Entry n k c`, exactly $c$ matchings of the $2n\times 2n$ board have $2k$ diagonal edges.
+
+| Theorem | What it proves |
+| --- | --- |
+| `A403080.maximum` | The last entry of each row is $M_n=(n-(n\bmod 2))!(n+(n\bmod 2))!$. |
+| `A403080.uniform` | Prescribing $2h+1$ admissible marks on an odd line of length $2r-1$ and one mark anywhere on each other odd line gives $4^h M_n/r$ matchings. |
+| `A403080.penultimate` | The entry one column before the last has the value above for every $n\ge 2$. |
+
+The file also proves the upper bound, parity and attainment of both levels. The [statement audit](../docs/STATEMENT_AUDIT.md#track-13-diagonal-grid-matchings) explains the coordinates and the correspondence between matchings and the data counted by the proof.
+
 ## Run verification
 
 ```bash
+lean DiagonalGrid.lean
 python3 verify_a403080.py
 python3 verify_counts.py
 ```
