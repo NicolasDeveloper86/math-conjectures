@@ -74,7 +74,8 @@ Numbers `01.` through `12.` index repository folders sequentially. Sections sepa
 - **Source:** Dawid Ryłko, [OEIS A403080](https://oeis.org/A403080) (December 2026).
 - **Verdict:** True for all $n \ge 1$.
 - **Result:** Diagonal-parity counting forces every maximum-diagonal matching ($2n(n-1)$ diagonal edges, $2n$ grid edges) to use exactly one grid edge per odd diagonal and factorize into $n$ independent odd-diagonal pairs meeting on active even diagonals $e = -(2n-2) + 4r$. Each active even diagonal of length $2k$ contributes $2 \binom{k+1}{2} = k(k+1)$ via the Unique Allowed Neighbor Lemma, multiplying to $(n!)^2$ for even $n$ and $(n-1)!(n+1)!$ for odd $n$.
-- **Package:** [`13-oeis-a403080-diagonal-grid/`](13-oeis-a403080-diagonal-grid/) (`PROOF.md`, `verify_a403080.py`).
+- [Two fewer diagonal edges](13-oeis-a403080-diagonal-grid/PENULTIMATE.md). For $n\ge 2$, the penultimate entry is $2n(n-1)(2n+5)/9$ times the last entry. The proof also counts matchings for each admissible set of marks on a single exceptional line.
+- **Package:** [`13-oeis-a403080-diagonal-grid/`](13-oeis-a403080-diagonal-grid/) (`PROOF.md`, `PENULTIMATE.md`, `verify_a403080.py`, `verify_counts.py`).
 
 ### 14. Minimally-sorted and $t$-stack-sortable permutations under $s_{123, 132}$ ⬜
 - **Source:** Owen Zhang, *The Order of the (123, 132)-Avoiding Stack Sort* ([arXiv:2405.01854](https://arxiv.org/abs/2405.01854)), Conjectures 4.3, 4.4, and 4.5.
