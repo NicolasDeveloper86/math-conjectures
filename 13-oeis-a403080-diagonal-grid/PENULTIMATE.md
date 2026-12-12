@@ -116,7 +116,7 @@ Both end marks are odd. When selected, the first has rank one and the last has o
 The local count is consequently $4^h(r+\varepsilon)$. Every choice fills the unmarked runs uniquely, and each matching determines its split and insertion. Multiplying by the unaffected factors and using $s(s+1)=r(r+\varepsilon)$ gives
 
 $$
-\frac{M_n}{s(s+1)}\,4^h(r+\varepsilon)=\frac{4^h}{r}M_n.
+\frac{M_n}{s(s+1)}\cdot 4^h(r+\varepsilon)=\frac{4^h}{r}M_n.
 $$
 
 This proves the uniform count.
@@ -125,7 +125,7 @@ This proves the uniform count.
 
 A matching with $2n(n-1)-2$ diagonal edges has $2n+2$ grid edges. Each grid edge marks exactly one of the $2n$ odd lines. Each such line has an odd number of marks, so exactly one has three and the rest have one each.
 
-On a line of length $2r-1$ with $r\ge 2$, every admissible triple is $2a-1,2b,2c-1$ with $1\le a\le b<c\le r$. Sending $(a,b,c)$ to $(a,b+1,c+1)$ gives a bijection with three-element subsets of $\{1,\ldots,r+1\}$. The contribution from this particular line is consequently
+On a line of length $2r-1$ with $r\ge 2$, every admissible triple is $2a-1,2b,2c-1$ with $1\le a\le b<c\le r$. Sending $(a,b,c)$ to $(a,b+1,c+1)$ gives a bijection with three-element subsets of $\lbrace 1,\ldots,r+1\rbrace$. The contribution from this particular line is consequently
 
 $$
 \binom{r+1}{3}\frac{4M_n}{r}=\frac{2(r^2-1)}{3}M_n.
